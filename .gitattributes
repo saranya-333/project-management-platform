@@ -1,0 +1,2 @@
+# Enforce LF line endings for shell scripts so start.sh and stop.sh execute cleanly across Windows/WSL/Linux/macOS
+*.sh text eol=lf
